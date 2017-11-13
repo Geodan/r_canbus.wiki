@@ -2,32 +2,30 @@
 - Up to March 19'th, id's were switched more than once per day, making the sensors difficult to trace
 https://github.com/Geodan/r_canbus/blob/ad87359cb521a1bddc718407fe4be56449b532dc/scripts/analysis.R#L16
 
-- 
+ 
 
-## Actielijst:
+## Dataquality
+[Tom] What triggers a location update
+  
+[Joep] How do the wiper signals work
 
-### Datakwaliteit
-[Tom] Wat triggert een locatie-update?
-  - 
-[Joep] Hoe werken de ruitenwissen waarnemingen?
+[Tom] Is it possible to connect vehicles to specific origin locations (night)
+	- There are 68641 measurements with a vin of 'undefined' (could be 1 sensor)
 
-[Tom] Auto's terugvinden obv. vaste locaties (nacht)
-	68641 waarnemingen hebben vin 'undefined' (1 voertuig?)
+How much of the data is missing (if possible per vehicle, based on measurements per day):
+* 	[Joep] - bakes 1x on = 1x brakes off
+* 	[Joep] - alarmlicht 1x on = 1x off
+* 	[??] - wipers => find out how this works
+* 	[??] -  speed: ~5kph intervals
+* 	[Tom] - air temp => find out what the interval is
+* 	[Joep] - fog lights => 1x on = 1x off
 
-Ontbrekende data (indien mogelijk per auto, gebaseerd op metingen binnen 1 dag):
-* 	[Joep] - remmen 1x aan = 1x rem los
-* 	[Joep] - alarmlicht 1x aan = 1x uit
-* 	[??] - ruitenwissers => uitzoeken hoe dat werkt
-* 	[??] -  snelheid: ~5kph intervallen
-* 	[Tom] - air temp => uitzoeken wat interval is
-* 	[Joep] - fog lights => 1x aan = 1x uit
+[Joep] Check: geom distance ~ speed * time in between
 
-[Joep] Check: afstand geom ~ snelheid * tijd er tussen
+[??] Can we find populations in vehicle behaviour? (combine avg speed, brake usage etc.)
 
-[??] Populatie van voertuiggedrag (snelheid, remmen)
-
-[Joep] Rem-aan, aanvullen met: 
-	start-snelheid, eind snelheid, tijdsinterval, A (versnelling)
+[Joep] Brake-on, add information: 
+	start-speed, end-speed, timeinterval, A (acelleration)
 
 
 
