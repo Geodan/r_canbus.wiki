@@ -27,7 +27,16 @@ How much of the data is missing (if possible per vehicle, based on measurements 
 [Joep] Brake-on, add information: 
 	start-speed, end-speed, timeinterval, A (acelleration)
 
+[Joep] Kleinste reminterval is 1 seconden. Dus:
+	- geen metingen onder 1 seconde OF alles afgerond naar 1 seconde
 
+[Joep] dt/dv diagram filteren/kleuren op startsnelheid
 
-### Inzichten:
-Waarnemingen per weekdag (weekend slechte dekking)
+[Joep] Uitrekenen hoeveel % remwaarnemingen ontbreekt
+
+## Data insights
+
+Koppelen Canbus NDW
+	Zoeken op punten langs A2 binnen 12 meter van OSM rijbaan
+	Analyse op rij/rem gedrag
+	Koppelen obv. gedeelde OSM rijlijn met NDW lusdata
