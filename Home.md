@@ -1,8 +1,14 @@
+## Findings:
+- Up to March 19'th, id's were switched more than once per day, making the sensors difficult to trace
+https://github.com/Geodan/r_canbus/blob/ad87359cb521a1bddc718407fe4be56449b532dc/scripts/analysis.R#L16
+
+- 
+
 ## Actielijst:
 
 ### Datakwaliteit
 [Tom] Wat triggert een locatie-update?
-
+  - 
 [Joep] Hoe werken de ruitenwissen waarnemingen?
 
 [Tom] Auto's terugvinden obv. vaste locaties (nacht)
