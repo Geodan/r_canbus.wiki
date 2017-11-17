@@ -20,7 +20,7 @@ How much of the data is missing (if possible per vehicle, based on measurements 
 * 	[Tom] - air temp => find out what the interval is
 * 	[Joep] - fog lights => 1x on = 1x off
 
-[Joep] Check: geom distance ~ speed * time in between
+
 
 [??] Can we find populations in vehicle behaviour? (combine avg speed, brake usage etc.)
 
@@ -32,7 +32,7 @@ How much of the data is missing (if possible per vehicle, based on measurements 
 
 [Joep] dt/dv diagram filteren/kleuren op startsnelheid
 
-[Joep] Uitrekenen hoeveel % remwaarnemingen ontbreekt
+
 
 ## Data insights
 
@@ -40,3 +40,7 @@ Koppelen Canbus NDW
 	Zoeken op punten langs A2 binnen 12 meter van OSM rijbaan
 	Analyse op rij/rem gedrag
 	Koppelen obv. gedeelde OSM rijlijn met NDW lusdata
+
+## Done
+
+[Joep] Uitrekenen hoeveel % remwaarnemingen ontbreekt
