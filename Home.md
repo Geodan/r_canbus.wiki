@@ -4,6 +4,8 @@ https://github.com/Geodan/r_canbus/blob/ad87359cb521a1bddc718407fe4be56449b532dc
 
 - A braking event is characterised by brake start signal followed by brake off signal (1 -> 0). After a brake off, no additional brake off is expected. Taking into account all braking signals from 2017-04-01, 96% of the sequences consists of 1-0 or 0-1. The remaining 4% is 0-0 or 1-1, indicating one or several missing measurements. 
 
+- Linear distance between measurements compares reasonably well with travelling distance calculated from speed recordings and time. Deviations are large when (1) vehicle is not moving for a long period of time; (2) distance between measuremens is very large. The case where the vehicle is not moving can be fixed in methodology. 
+
 ## Dataquality
 [Tom] What triggers a location update
   
@@ -20,8 +22,6 @@ How much of the data is missing (if possible per vehicle, based on measurements 
 * 	[Tom] - air temp => find out what the interval is
 * 	[Joep] - fog lights => 1x on = 1x off
 
-
-
 [??] Can we find populations in vehicle behaviour? (combine avg speed, brake usage etc.)
 
 [Joep] Brake-on, add information: 
@@ -32,7 +32,7 @@ How much of the data is missing (if possible per vehicle, based on measurements 
 
 [Joep] dt/dv diagram filteren/kleuren op startsnelheid
 
-
+[?] Estimate percentage of time that data is missing, e.g. no measurements for minutes while last recorded speed was > 0 km/h.
 
 ## Data insights
 
