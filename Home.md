@@ -2,7 +2,7 @@
 - Up to March 19'th, id's were switched more than once per day, making the sensors difficult to trace
 https://github.com/Geodan/r_canbus/blob/ad87359cb521a1bddc718407fe4be56449b532dc/scripts/analysis.R#L16
 
- 
+- A braking event is characterised by brake start signal followed by brake off signal (1 -> 0). After a brake off, no additional brake off is expected. Taking into account all braking signals from 2017-04-01, 96% of the sequences consists of 1-0 or 0-1. The remaining 4% is 0-0 or 1-1, indicating one or several missing measurements. 
 
 ## Dataquality
 [Tom] What triggers a location update
@@ -14,9 +14,6 @@ https://github.com/Geodan/r_canbus/blob/ad87359cb521a1bddc718407fe4be56449b532dc
 
 How much of the data is missing (if possible per vehicle, based on measurements per day):
 * 	[Joep] - bakes 1x on = 1x brakes off
-
-A braking event is characterised by brake start signal followed by brake off signal (1 -> 0). After a brake off, no additional brake off is expected. Taking into account all braking signals from 2017-04-01, 96% of the sequences consists of 1-0 or 0-1. The remaining 4% is 0-0 or 1-1, indicating one or several missing measurements.
-
 * 	[Joep] - alarmlicht 1x on = 1x off
 * 	[??] - wipers => find out how this works
 * 	[??] -  speed: ~5kph intervals
